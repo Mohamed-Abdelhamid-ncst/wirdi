@@ -1,0 +1,9 @@
+.voicePanel{border:1px solid #b89a594d;padding:14px;border-radius:16px;margin:12px 0;background:#b89a590a}
+.voicePanel label,.voicePanel select,.voicePanel small{display:block;width:100%;min-width:0;max-width:100%}
+.voicePanel select{margin:5px 0 10px;text-overflow:ellipsis;font:inherit;padding:8px}
+.voicePanel small{line-height:1.75;opacity:.85}
+.voicePanel summary{cursor:pointer;font-weight:bold;padding:10px 0}
+.voicePanel details{border-top:1px solid #b89a594d;margin-top:8px}
+#voiceStatus:not(:empty){padding:6px 0;font-weight:bold}
+dialog .audioOptions{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
+.bookBar .voiceShortcut{min-width:0;white-space:normal;height:auto}
